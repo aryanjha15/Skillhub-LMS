@@ -63,9 +63,9 @@ app.use(cors({
     credentials: true // Allow cookies to be sent
 }));
 
-// Rate limiting
+// Rate limiting (adjusted for high threshold in development environment)
 const limiter = rateLimit({
-    max: 100, // Limit each IP to 100 requests per windowMs
+    max: process.env.NODE_ENV === 'development' ? 10000 : 100, // 10k requests/hr in dev
     windowMs: 60 * 60 * 1000, // 1 hour
     message: 'Too many requests from this IP, please try again in an hour!'
 });
