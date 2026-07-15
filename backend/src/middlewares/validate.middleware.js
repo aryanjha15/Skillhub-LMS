@@ -11,10 +11,10 @@ const validate = (schema) => (req, res, next) => {
             query: req.query,
             params: req.params,
         });
-        // Assign validated and transformed data back to req properties
-        req.body = parsed.body;
-        req.query = parsed.query;
-        req.params = parsed.params;
+        // Assign validated and transformed data back to req properties only if defined in the schema
+        if (parsed.body !== undefined) req.body = parsed.body;
+        if (parsed.query !== undefined) req.query = parsed.query;
+        if (parsed.params !== undefined) req.params = parsed.params;
         next();
     } catch (err) {
         // Zod throws a ZodError which contains an array of issues.
