@@ -1,0 +1,216 @@
+%-------------------------
+% ATS-Optimized Resume in LaTeX
+% Author : Aryan Jha
+% Target: AI & Software Engineering Internships
+% Based off of: Jake's Resume (https://github.com/sbryngelson/resume)
+% License : MIT
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins to standard 0.5 in
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generated PDF is machine readable / ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+    \textbf{\Huge \scshape Aryan Jha} \\ \vspace{8pt}
+    \small +91 8860271341 $|$ 
+    \href{mailto:onlineclass9582@gmail.com}{\underline{onlineclass9582@gmail.com}} $|$ 
+    \href{https://github.com/aryanjha15}{\underline{github.com/aryanjha15}} \\
+    \small Delhi, India (Available for Internship)
+    % Note: If you have a LinkedIn profile, you can add it below:
+    % $|$ \href{https://linkedin.com/in/your-profile}{\underline{linkedin.com/in/your-profile}}
+\end{center}
+
+
+%-----------SUMMARY-----------
+\section{Professional Summary}
+Computer Science Engineering undergraduate with strong foundations in Data Structures \& Algorithms (DSA), Object-Oriented Programming (OOP), Full-Stack Web Development, and Artificial Intelligence (AI). Experienced in building responsive web applications using the MERN stack and developing clean, user-focused frontend interfaces with React.js. Passionate about solving real-world problems through software engineering, backend API development, and continuously expanding expertise in generative AI and scalable application architectures.
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Delhi Skill and Entrepreneurship University (DSEU)}{Delhi, India}
+      {Bachelor of Technology (B.Tech.) in Computer Science Engineering; CGPA: 8.2 / 10.0}{Aug 2024 -- Present}
+      \resumeItemListStart
+        \resumeItem{Current Year: 2nd Year (Expected Graduation: May 2028)}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {St. Mary's Public School}{Delhi, India}
+      {Senior Secondary (Class XII)}{Completed: 2024}
+      
+    \resumeSubheading
+      {St. Mary's Public School}{Delhi, India}
+      {Secondary (Class X)}{Completed: 2022}
+  \resumeSubHeadingListEnd
+
+
+%-----------RELEVANT COURSEWORK-----------
+\section{Relevant Coursework}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     Data Structures, Algorithms, Object-Oriented Programming (OOP), Database Management Systems (DBMS), Operating Systems, Computer Networks, Software Engineering, Artificial Intelligence (AI)
+    }}
+\end{itemize}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Java, C++, Python, JavaScript (ES6+), C} \\
+     \textbf{Frontend Development}{: React.js, HTML5, CSS3, Tailwind CSS, Bootstrap, Responsive Web Design} \\
+     \textbf{Backend Development}{: Node.js, Express.js, REST APIs, CRUD Operations} \\
+     \textbf{Database Management}{: MongoDB, SQL Basics} \\
+     \textbf{Artificial Intelligence (AI)}{: Prompt Engineering, AI Fundamentals, Generative AI Concepts} \\
+     \textbf{Developer Tools \& Utilities}{: Git Version Control, GitHub, VS Code, Postman, Debugging} \\
+     \textbf{Currently Learning}{: Machine Learning, NumPy, Pandas, Scikit-learn, Large Language Models (LLMs)} \\
+     \textbf{Soft Skills}{: Problem Solving, Team Collaboration, Communication, Critical Thinking, Analytical Thinking, Adaptability}
+    }}
+ \end{itemize}
+
+
+%-----------PROJECTS-----------
+\section{Academic Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+        {\href{https://github.com/aryanjha15}{\underline{Samidha LMS}} $|$ \emph{React.js, Node.js, Express.js, MongoDB, JWT, REST API}}{}
+        \resumeItemListStart
+          \resumeItem{Developed a full-stack Learning Management System (LMS) using the MERN stack supporting user authentication, course management, and dynamic student dashboards.}
+          \resumeItem{Designed MongoDB collections for efficient storage and relationships between users, courses, and learning content.}
+          \resumeItem{Implemented RESTful API endpoints for seamless frontend-backend communication, handling user CRUD operations and backend state validation.}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\href{https://github.com/aryanjha15}{\underline{Netflix Frontend UI Clone}} $|$ \emph{React.js, HTML5, CSS3, CSS Grid, Flexbox}}{}
+        \resumeItemListStart
+          \resumeItem{Engineered a high-fidelity Netflix homepage replica using React.js and CSS Grid/Flexbox to ensure responsive web design across multiple viewport sizes.}
+          \resumeItem{Integrated dynamic frontend data structures for rendering media posters and simulated real-time user title selections.}
+          \resumeItem{Optimized layout styles and static media assets to minimize render-blocking and enhance initial page speed.}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\href{https://github.com/aryanjha15}{\underline{Swiggy Frontend UI Clone}} $|$ \emph{React.js, JavaScript (ES6), CSS3, Component Reusability}}{}
+        \resumeItemListStart
+          \resumeItem{Created a responsive food delivery dashboard inspired by Swiggy, focusing on UI/UX best practices and reusable React components.}
+          \resumeItem{Leveraged modern JavaScript/ES6 and state management to implement dynamic menus, cart additions, and filtering logic.}
+          \resumeItem{Utilized Git version control throughout the software development lifecycle (SDLC) for feature tracking and debugging.}
+        \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%-----------CODING PROFILES-----------
+\section{Coding Profiles}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{GitHub Portfolio}{: \href{https://github.com/aryanjha15}{\underline{github.com/aryanjha15}} (10+ public repositories containing full-stack and frontend applications)} \\
+     \textbf{LeetCode}{: \href{https://leetcode.com/u/YOUR-LEETCODE-USERNAME/}{\underline{leetcode.com/u/your\_username}} (Focusing on DSA, Arrays, Strings, and recursion patterns)} \\
+     \textbf{HackerRank / GeeksforGeeks}{: Placed under active development to practice fundamentals and coding challenges}
+    }}
+ \end{itemize}
+
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{MERN Stack Web Development Certification} $|$ Coursera / Udemy (Details) \\
+     \textbf{Google AI Fundamentals / Prompt Engineering Basics} $|$ Google Cloud (Details) \\
+     \textbf{Java Programming Foundations} $|$ Oracle Academy / NPTEL (Details)
+    }}
+ \end{itemize}
+
+
+%-----------ACHIEVEMENTS-----------
+\section{Achievements \& Leadership}
+ \resumeSubHeadingListStart
+   \resumeItem{Maintaining an aggregate CGPA of \textbf{8.2/10.0} in B.Tech. Computer Science Engineering at DSEU.}
+   \resumeItem{Successfully built and deployed \textbf{3+ web development applications} utilizing MERN stack and React.}
+   \resumeItem{Active contributor on GitHub, managing multiple public repositories showcasing clean code and version control practices.}
+ \resumeSubHeadingListEnd
+
+
+%-----------LANGUAGES & INTERESTS-----------
+\section{Languages \& Interests}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: English (Professional), Hindi (Native)} \\
+     \textbf{Interests}{: Full-Stack Development, Problem Solving, Artificial Intelligence, Tech Blogging, Listening to Music}
+    }}
+ \end{itemize}
+
+\end{document}

@@ -27,9 +27,8 @@ const CourseCard = ({ course }) => {
   };
 
   return (
-    <Link to={`/courses/${course._id}`} className="block">
-      <div className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col h-full translate-y-0 hover:-translate-y-1">
-        {/* Image Container with Overlay */}
+    <div className="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 flex flex-col h-full transition-transform duration-300 hover:-translate-y-1">
+      <Link to={`/courses/${course._id}`} className="block flex-1 group">
         <div className="relative aspect-video overflow-hidden bg-gray-100">
           <img
             src={course.thumbnail}
@@ -41,7 +40,6 @@ const CourseCard = ({ course }) => {
           </div>
         </div>
 
-        {/* Content */}
         <div className="p-5 flex flex-col flex-grow">
           <h3 className="font-bold text-gray-900 text-lg line-clamp-2 mb-2 group-hover:text-primary-600 transition-colors">
             {course.title}
@@ -60,7 +58,7 @@ const CourseCard = ({ course }) => {
             <span className="font-medium">{course.instructor?.name || 'Instructor'}</span>
           </div>
 
-          <div className="flex items-center justify-between border-t border-gray-100 pt-4 mt-auto">
+          <div className="flex items-center justify-between border-t border-gray-100 pt-4">
             <div className="flex items-center space-x-4">
               <div className="flex items-center space-x-1 text-amber-500">
                 <Star size={16} className="fill-current" />
@@ -71,19 +69,20 @@ const CourseCard = ({ course }) => {
                 <span className="text-sm">{course.totalStudents || 0}</span>
               </div>
             </div>
-            <div className="text-lg font-black text-dark flex items-center justify-between">
-              {course.price === 0 ? 'Free' : `$${course.price}`}
-              <button
-                onClick={handleEnroll}
-                className="ml-4 bg-primary-600 hover:bg-primary-700 text-white font-medium px-4 py-2 rounded-lg transition disabled:opacity-50"
-              >
-                Enroll
-              </button>
-            </div>
+            <span className="text-lg font-black text-dark">{course.price === 0 ? 'Free' : `$${course.price}`}</span>
           </div>
         </div>
+      </Link>
+      <div className="p-5 border-t border-gray-100 bg-white">
+        <button
+          type="button"
+          onClick={handleEnroll}
+          className="w-full bg-primary-600 hover:bg-primary-700 text-white font-medium px-4 py-3 rounded-lg transition disabled:opacity-50"
+        >
+          Enroll
+        </button>
       </div>
-    </Link>
+    </div>
   );
 };
 
